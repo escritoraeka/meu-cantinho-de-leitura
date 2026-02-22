@@ -1,0 +1,91 @@
+body {
+    background: radial-gradient(circle, #12001f, #000);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    margin: 0;
+}
+
+header {
+    padding: 20px;
+}
+
+.logo {
+    color: gold;
+    text-shadow: 0 0 15px purple;
+}
+
+.pagamento {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 420px;
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.4);
+}
+
+.card h2 {
+    text-align: center;
+    font-size: 28px;
+}
+
+.preco {
+    text-align: center;
+    font-size: 18px;
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.info, .formas {
+    margin-bottom: 20px;
+}
+
+.info h3, .formas h3 {
+    color: #d4af37;
+}
+
+ol {
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.acoes {
+    text-align: center;
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px 24px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 15px;
+}
+
+.whatsapp {
+    background: #25d366;
+    color: black;
+    font-weight: bold;
+}
+
+.voltar {
+    background: transparent;
+    border: 1px solid #777;
+    color: white;
+}
+
+.nota {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-top: 15px;
+    text-align: center;
+
+}

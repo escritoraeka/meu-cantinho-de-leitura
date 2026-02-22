@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pagamento | Meu Cantinho de Leitura</title>
+        <link rel="stylesheet" href="pagamento.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body>
+
+        <header>
+            <h1 class="logo">Meu Cantinho de Leitura</h1>
+        </header>
+
+        <section class="pagamento">
+
+            <div class="card"></div>
+
+            <h2 id="nomeLivro"></h2>
+            <p class="preco">Preço: <strong>4.500 kz</strong></p>
+
+            <div class="info">
+                <h3>Como obter o livro</h3>
+                <ol>
+                    <li>Faça o pagamento no valor de <b>4.500 kz</b></li>
+                    <li>Tire foto ou print do comprovativo</li>
+                    <li>Após confirmação, receberá o livro em <b>PDF</b></li>
+                </ol>
+            </div>
+
+            <div class="formas">
+                <h3>Formas de pagamento</h3>
+                <p>Express: 927488351</p>
+                <p>Transferência Simples: AO06004000005996519710252</p>
+            </div>
+
+            <div class="acoes">
+                <button class="whatsapp" onclick="enviarWhats()">
+                    <i class="fa-brands fa-whatsapp"></i> Enviar comprovativo
+                </button>
+
+                <button class="voltar" onclick="voltarLivro()">Voltar</button></div>
+
+                <p class="nota">
+                    O envio do livro é feito após confirmação do pagamento.
+                </p>
+
+            </div>
+        </section>
+
+        <script src="pagamento.js"></script>
+    </body>
+</html>

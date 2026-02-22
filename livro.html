@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Cantinho de Leitura</title>
+    <link rel="stylesheet" href="livro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="topo">
+        <h1 class="logo">Meu Cantinho de Leitura</h1>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="overlay"></div>
+
+        <div class="conteudo">
+            <div class="capa">
+                <img id="imgLivro" src="imagens/jovens-de-fogo.jpg">
+            </div>
+
+            <div class="info">
+                <h2 id="titulo">Jovens de Fogo</h2>
+                <div class="meta" id="meta">
+                    <span><i class="fa-solid fa-calendar"></i> 2025</span>
+                    <span><i class="fa-solid fa-user-shield"></i> Livre</span>
+                    <span><i class="fa-solid fa-heart"></i>Fé</span>
+                </div>
+
+                <p class="descricao" id="descricao">
+                    Jovens de Fogo é um chamado para uma geração que se recusa a viver uma fé fria. Este livro
+desperta corações, reacende a paixão por Deus e desafia jovens a viverem com identidade em
+Cristo, santidade, propósito e ousadia espiritual. Uma leitura intensa, transformadora e atual
+para quem deseja manter o fogo aceso mesmo em tempos difíceis.
+                </p>
+
+                <div class="botoes">
+                    <button class="comprar" onclick="comprar()">
+                        <i class="fa-solid fa-cart-shopping"></i> Comprar</button>
+                        <button class="voltar" onclick="voltar()">
+                            <i class="fa-solid fa-arrow-left"></i> Início
+                        </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="outros">
+        <h3>Outros Livros</h3>
+
+        <div class="lista">
+
+            <div class="card" 
+            onclick="trocarLivro('O Preço da Fé', '2024 | 12+ | Drama Cristã', 'Uma cantora famosa perde tudo após uma tragédia que marca sua alma para sempre. Entre a dor, a pressão do mundo e um encontro inesperado com Jesus,ela descobre que a verdadeira cura não vem da fama, mas da fé.', 'imagens/o-preco-da-fe.jpg')"><img src="imagens/o-preco-da-fe.jpg"></div>
+
+            <div class="card" 
+            onclick="trocarLivro('Namoro Cristão', '2025 | Livre | Pureza e Fé', 'Descubra como viver um namoro que honra a Deus! Namoro Cristão é um guia completo que ensina princípios, limites, fé e propósito para construir relacionamentos saudáveis e abençoados. ideal para todos as idades, este livro vai transformar a sua forma de amar, esperar e se relacionar.', 'imagens/namoro-cristao.jpg')"><img src="imagens/namoro-cristao.jpg"></div>
+
+            <div class="card" 
+            onclick="trocarLivro('Entre Deus e o meu coração', '2026 | 14+ | Renúncia', 'Bianca acreditava que amar alguém significava lutar até o fim. Até que percebe que o relacionamento com Tiago, embora cheio de carinho, está esfriando sua fé. Ela começa a faltar nos cultos, a orar menos, a se sentir vazia. E então entende que talvez o verdadeiro amor a Deus exija renúncia. Mas será que ela é forte o suficiente para abrir mão de quem ama?.', 'imagens/entre-deus-e-o-meu-coracao.jpg')"><img src="imagens/entre-deus-e-o-meu-coracao.jpg"></div>
+            
+            <div class="card" 
+            onclick="trocarLivro('Rico por Dentro', '2024 | Livre | Ensinamento', 'É um livro inspirador que mostra como a verdadeira prosperidade nasce na mente. Através de reflexões práticas e motivadoras, ensina a desenvolver uma mentalidade forte, hábitos positivos e uma visão de abundância para transformar a vida de dentro de fora.', 'imagens/rico-por-destino.jpg')"><img src="imagens/rico-por-destino.jpg"></div>
+
+            <div class="card" 
+            onclick="trocarLivro('Além do Preconceito', '2025 | 16+ | Drama e Superação', 'Dois jovens de mundo opostos desafiam o racismo, o ódio e o poder em nome de um sentimento verdadeiro.', 'imagens/alem-do-preconceito.jpg')"><img src="imagens/alem-do-preconceito.jpg"></div>
+
+            <div class="card" 
+            onclick="trocarLivro('Casais que Oram Juntos, ficam juntos', '2025 | 18+ | Fé', 'É um guia profundo, inspirador e transformador para namorados, noivos e casados que desejam fortalecer o seu relacionamento através da fé. com mensagens emocionantes, práticas e cheias de esperança, este livro revela como a oração pode curar feridas, restaurar o amor, fortalecer a união e conduzir o casal a uma vida a dois mais sólida, equilibrada e abençoada por Deus. Um convite poderoso para colocar Deus no centro do relacionamento e construir um amor que resiste a todas as tempestades.', 'imagens/casais-que-oram-juntos.jpg')"><img src="imagens/casais-que-oram-juntos.jpg"></div>
+           
+           <div class="card" 
+            onclick="trocarLivro('Te Esperei Orando', '2026 | 12+ | Fé', 'Ema, uma jovem angolana cristã que deixa seu país para estudar nos Estados Unidos, decidida a focar em Deus e nos seus sonhos. Quando conhece Matthew, um jovem temente a Deus que também carrega feridas do passado, ambos descobrem que algumas histórias de amor não nascem da pressa, mas de oração, da espera e da fé.', 'imagens/te-esperei-orando.jpg')"><img src="imagens/te-esperei-orando.jpg"></div>
+           
+            <div class="card" 
+            onclick="trocarLivro('A Menina de Deus', '2025 | 12+ | Drama Cristã', 'Conta a história de uma jovem cristã que cai, é julgada pela sociedade e rejeitada por aqueles que mais admirava. Entre a dor, a vergonha e o silêncio, ela descobre que o amor de Deus não a abandona na queda, mas a levanta com graça. Uma história realista, intensa e transformadora sobre erro, perdão e recomeço.', 'imagens/a-menina-de-deus.jpg')"><img src="imagens/a-menina-de-deus.jpg"></div>
+
+            <div class="card" 
+            onclick="trocarLivro('Não Deixe a Chama Apagar', '2025 | Livre | Fé', 'É um livro cristão profundo e inspirador que desperta a fé, reacende a esperança e restaura a intimidade com Deus. Através de palavras simples e cheias do Espírito, a escritora E.K.A conduz o leitor a um reecontro com o primeiro amor, lembrando que, mesmo em meio ás lutas, a chama de Deus ainda pode arder com força no coração.', 'imagens/nao-deixe-a-chama-apagar.jpg')"><img src="imagens/nao-deixe-a-chama-apagar.jpg"></div>  
+        
+            <div class="card" 
+            onclick="trocarLivro('50 Desafios para Apimentar Seu Relacionamento', '2025 | 18+ | Ensinamento', 'Este livro é um convite para reacender a chama do amor de forma leve, divertida e intencional. Com 50 desafios práticos, você e seu parceiro(a) vão fortalecer a conexão, melhorar a comunicação, criar momentos inesquecíveis e redescobrir o prazer de caminhar juntos. ideal para casais que desejam sair da rotina e transformar pequenos gestos em grandes experiências de amor. Porque relacionamentos saudáveis também precisam ser cuidados todos os dias.', 'imagens/50-desafios.jpg')"><img src="imagens/50-desafios.jpg"></div>
+
+            <div class="card" 
+            onclick="trocarLivro('A Tua Graça me Basta', '2025 | Livre | Fé', 'Conheça Rebeca, uma jovem cristã, firme na fé, que vê sua vida entrelaçar-se com a de um jovem marcado por perdas profundas, revolta e silêncio diante de Deus. entre dor, afastamento, quedas e redenção, a história revela que mesmo quando tudo parece perdido, a graça de Deus continua sendo suficiente para restaurar, curar e dar um novo propósito á vida.', 'imagens/a-graca-me-basta.jpg')"><img src="imagens/a-graca-me-basta.jpg"></div>
+            
+            <div class="card" 
+            onclick="trocarLivro('A Carteira Inteligente', '2025 | Livre | Ensinamento', 'Este livro nasce da realidade de muitas pessoas que nunca tiveram educação financeira na escola, mas que enfrentam diariamente decisões sobre gastos, dívidas, poupança e sonhos. Ao longo das páginas, o leitor é conduzido de forma simples e acessível a compreender o dinheiro, mudar a mentalidade financeira e construir hábitos que geram estabilidade e liberdade.', 'imagens/a-carteira-inteligente.jpg')"><img src="imagens/a-carteira-inteligente.jpg"></div>
+            
+            <div class="card" 
+            onclick="trocarLivro('Até ao Último Suspiro', '2024 | 16+ | Drama e Romance', 'Laura, uma jovem marcada por desilusões, encontra Gabriel, um rapaz cheio de sonhos mas com pouco tempo de vida. Entre amor, segredos e despedidas, eles vivem uma história intensa que prova que o verdadeiro amor vale cada suspiro.', 'imagens/ate-ao-ultimo-suspiro.jpg')"><img src="imagens/ate-ao-ultimo-suspiro.jpg"></div>
+            
+            <div class="card" 
+            onclick="trocarLivro('O que Deus me ensinou no deserto', '2024 | Livre | Fé', 'É uma obra profunda e transformadora que revela como os momentos de dor, silêncio e solidão podem tornar-se o ponto de encontro mais íntimo com Deus. Através de reflexões espirituais e ensinamentos marcantes, o livro mostra que o deserto não é um castigo, mas um lugar de preparação, amadurecimento e renascimento da fé. uma leitura inspiradora para quem precisa reencontrar esperança, propósito e direcção em Deus.', 'imagens/o-que-deus-me-ensinou.jpg')"><img src="imagens/o-que-deus-me-ensinou.jpg"></div>
+       
+             <div class="card" 
+            onclick="trocarLivro('Espelho do Destino', '2024 | 16+ | Drama e Romance', 'Duas irmãs gêmeas. Um amor proibido. Segredos que atravessam o espelho da alma. Em Espelho do Destino, o que ser apenas rivalidade se transforma numa teia sombria de inveja, mentiras e crimes chocantes. Lara luta para sobreviver - ao passado, á doença e á própria irmã - enquanto Laura deixa que o ódio a conduza por um caminho sem volta. Entre amor, obsessão e tragédia, verdades são reveladas e escolhas mudam destinos para sempre. Até onde alguém é capaz de ir por amor? E quando o maior inimigo reflete o seu próprio rosto?', 'imagens/espelho-do-destino.jpg')"><img src="imagens/espelho-do-destino.jpg"></div>
+
+        </div>
+    </section>
+
+    <script src="livro.js"></script>
+</body>
+</html>

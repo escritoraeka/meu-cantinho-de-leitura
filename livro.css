@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    background: #07070c;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.topo {
+    padding: 20px;
+    position: absolute;
+    z-index: 10;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    text-shadow: 0 0 15px purple;
+}
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(120deg, #0b0014, #000);
+}
+
+.overlay {
+    position: absolute; 
+    inset: 0;
+    background: radial-gradient(circle, rgba(128,0,255,0.15), black);
+    backdrop-filter: blur(6px);
+}
+
+.conteudo {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    gap: 50px;
+    padding: 120px 60px;
+    flex-wrap: wrap;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.capa img {
+    width: 280px;
+    border-radius: 16px;
+    box-shadow: 0 0 40px rgba(160,0,255,0.7);
+    transition: 0.5s;
+}
+
+.capa img:hover {
+    transform:scale(1.05);
+}
+
+.info {
+    max-width: 520px;
+}
+
+.info h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.meta {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.meta span {
+    background: rgba(255,255,255,0.05);
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.descricao {
+    margin-top: 20px;
+    line-height: 1.7;
+    font-size: 16px;
+    color: #eee;
+}
+
+.botoes {
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px 26px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    margin-right: 10px;
+}
+
+.comprar {
+    background: linear-gradient(45deg, purple, gold);
+    color: black;
+    font-weight: bold;
+}
+
+.voltar {
+    background: transparent;
+    border: 1px solid #777;
+    color: white;
+}
+
+.outros {
+    padding: 60px;
+    background: #050509;
+}
+
+.outros h3 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.lista {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+}
+
+.card img {
+    width: 150px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.card img:hover {
+    transform: scale(1.15);
+}
